@@ -24,7 +24,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'AI / Backend Engineer building LLM systems and immersive 3D applications',
-            supporting: 'Computer Engineering student at FIB-UPC with experience in Python, FastAPI, LLMs, RAG, clinical NLP pipelines, Unity/VR and 3D graphics',
+            supporting: 'Computer Vision Engineer in the R&D team at Tavil and Computer Engineering graduate from FIB-UPC, with experience in Python, FastAPI, LLMs, RAG, clinical NLP pipelines, Unity/VR and 3D graphics',
             status: 'Open to Work / Research',
             cta: 'View Projects',
             download: 'Download CV'
@@ -40,6 +40,14 @@ const translations = {
         experience: {
             title: 'Experience & Education',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "R&D",
+                    role: "Computer Vision Engineer",
+                    desc: "Computer vision and AI for industrial automation, inspection and production equipment — image processing, deep learning and industrial camera integration",
+                    period: "Nov 2026 – Present",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Research Unit',
@@ -61,7 +69,7 @@ const translations = {
                     subtitle: 'Barcelona',
                     role: 'Computer Engineering Degree',
                     desc: 'Algorithms, Python, C++, computer graphics, ML and system design',
-                    period: '2022 – Present',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -166,7 +174,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingeniero IA / Backend construyendo sistemas LLM y aplicaciones 3D inmersivas',
-            supporting: 'Estudiante de Ingeniería Informática en FIB-UPC con experiencia en Python, FastAPI, LLMs, RAG, NLP clínico, Unity/VR y gráficos 3D',
+            supporting: 'Computer Vision Engineer en el equipo de I+D de Tavil y graduado en Ingeniería Informática por la FIB-UPC, con experiencia en Python, FastAPI, LLMs, RAG, NLP clínico, Unity/VR y gráficos 3D',
             status: 'Abierto a Trabajo / Investigación',
             cta: 'Ver Proyectos',
             download: 'Descargar CV'
@@ -182,6 +190,14 @@ const translations = {
         experience: {
             title: 'Experiencia y Educación',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "I+D",
+                    role: "Ingeniero de Visión por Computador",
+                    desc: "Visión por computador e IA para automatización industrial, inspección y equipos de producción — procesamiento de imagen, deep learning e integración con cámaras industriales",
+                    period: "Nov 2026 – Presente",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unidad de Investigación',
@@ -203,7 +219,7 @@ const translations = {
                     subtitle: 'Barcelona',
                     role: 'Grado en Ingeniería Informática',
                     desc: 'Algoritmos, Python, C++, gráficos, ML y diseño de sistemas',
-                    period: '2022 – Presente',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -306,7 +322,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Enginyer IA / Backend construint sistemes LLM i aplicacions 3D immersives',
-            supporting: "Estudiant d'Enginyeria Informàtica a la FIB-UPC amb experiència en Python, FastAPI, LLMs, RAG, NLP clínic, Unity/VR i gràfics 3D",
+            supporting: "Computer Vision Engineer a l'equip d'R+D de Tavil i graduat en Enginyeria Informàtica per la FIB-UPC, amb experiència en Python, FastAPI, LLMs, RAG, NLP clínic, Unity/VR i gràfics 3D",
             status: 'Obert a Treball / Recerca',
             cta: 'Veure Projectes',
             download: 'Descarregar CV'
@@ -322,6 +338,14 @@ const translations = {
         experience: {
             title: 'Experiència i Educació',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "R+D",
+                    role: "Enginyer de Visió per Computador",
+                    desc: "Visió per computador i IA per a automatització industrial, inspecció i equips de producció — processament d'imatge, deep learning i integració amb càmeres industrials",
+                    period: "Nov 2026 – Present",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unitat de Recerca',
@@ -343,7 +367,7 @@ const translations = {
                     subtitle: 'Barcelona',
                     role: "Grau en Enginyeria Informàtica",
                     desc: "Algorismes, Python, C++, gràfics, ML i disseny de sistemes",
-                    period: '2022 – Present',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -446,7 +470,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingegnere IA / Backend che sviluppa sistemi LLM e applicazioni 3D immersive',
-            supporting: 'Studente di Ingegneria Informatica alla FIB-UPC con esperienza in Python, FastAPI, LLMs, RAG, NLP clinico, Unity/VR e grafica 3D',
+            supporting: 'Computer Vision Engineer nel team R&S di Tavil e laureato in Ingegneria Informatica alla FIB-UPC, con esperienza in Python, FastAPI, LLMs, RAG, NLP clinico, Unity/VR e grafica 3D',
             status: 'Disponibile per Lavoro / Ricerca',
             cta: 'Vedi Progetti',
             download: 'Scarica CV'
@@ -462,6 +486,14 @@ const translations = {
         experience: {
             title: 'Esperienza e Formazione',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "R&S",
+                    role: "Ingegnere di Computer Vision",
+                    desc: "Computer vision e IA per automazione industriale, ispezione e impianti di produzione — elaborazione di immagini, deep learning e integrazione con telecamere industriali",
+                    period: "Nov 2026 – Presente",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unità di Ricerca',
@@ -483,7 +515,7 @@ const translations = {
                     subtitle: 'Barcellona',
                     role: 'Laurea in Ingegneria Informatica',
                     desc: 'Algoritmi, Python, C++, computer graphics, ML e progettazione sistemi',
-                    period: '2022 – Presente',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -586,7 +618,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingénieur IA / Backend développant des systèmes LLM et applications 3D immersives',
-            supporting: 'Étudiant en Ingénierie Informatique à FIB-UPC avec expérience en Python, FastAPI, LLMs, RAG, NLP clinique, Unity/VR et graphiques 3D',
+            supporting: 'Computer Vision Engineer dans l’équipe R&D de Tavil et diplômé en Ingénierie Informatique de la FIB-UPC, avec expérience en Python, FastAPI, LLMs, RAG, NLP clinique, Unity/VR et graphiques 3D',
             status: 'Ouvert aux Opportunités / Recherche',
             cta: 'Voir Projets',
             download: 'Télécharger CV'
@@ -602,6 +634,14 @@ const translations = {
         experience: {
             title: 'Expérience et Formation',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "R&D",
+                    role: "Ingénieur en Vision par Ordinateur",
+                    desc: "Vision par ordinateur et IA pour l'automatisation industrielle, l'inspection et les équipements de production — traitement d'images, deep learning et intégration de caméras industrielles",
+                    period: "Nov 2026 – Présent",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unité de Recherche',
@@ -623,7 +663,7 @@ const translations = {
                     subtitle: 'Barcelone',
                     role: "Licence en Ingénierie Informatique",
                     desc: "Algorithmes, Python, C++, infographie, ML et conception de systèmes",
-                    period: '2022 – Présent',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -726,7 +766,7 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'KI / Backend Engineer, der LLM-Systeme und immersive 3D-Anwendungen entwickelt',
-            supporting: 'Informatikstudent an der FIB-UPC mit Erfahrung in Python, FastAPI, LLMs, RAG, klinischem NLP, Unity/VR und 3D-Grafik',
+            supporting: 'Computer Vision Engineer im F&E-Team von Tavil und Informatikabsolvent der FIB-UPC, mit Erfahrung in Python, FastAPI, LLMs, RAG, klinischem NLP, Unity/VR und 3D-Grafik',
             status: 'Offen für Arbeit / Forschung',
             cta: 'Projekte Ansehen',
             download: 'CV Herunterladen'
@@ -742,6 +782,14 @@ const translations = {
         experience: {
             title: 'Erfahrung und Ausbildung',
             timeline: [
+                {
+                    org: "Tavil Ind, SAU",
+                    subtitle: "F&E",
+                    role: "Computer Vision Engineer",
+                    desc: "Computer Vision und KI für industrielle Automatisierung, Inspektion und Produktionsanlagen — Bildverarbeitung, Deep Learning und Integration von Industriekameras",
+                    period: "Nov 2026 – Aktuell",
+                    type: 'work'
+                },
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Forschungsabteilung',
@@ -763,7 +811,7 @@ const translations = {
                     subtitle: 'Barcelona',
                     role: 'Bachelor Informatik',
                     desc: 'Algorithmen, Python, C++, Computergrafik, ML und Systemdesign',
-                    period: '2022 – Aktuell',
+                    period: '2022 – 2026',
                     type: 'education'
                 }
             ]
@@ -1558,7 +1606,7 @@ function App() {
                                 </motion.a>
 
                                 <motion.a
-                                    href="/cv-joan-vila-orus.pdf"
+                                    href="/CV_Joan_vila_orus.pdf"
                                     download
                                     whileHover={{ scale: 1.035, y: -3 }}
                                     whileTap={{ scale: 0.97 }}
