@@ -5,7 +5,7 @@ import {
     Briefcase, GraduationCap, Code2, Brain, Terminal, Cpu,
     Eye, Gamepad2, Bot, Database, Cloud, Container,
     ChevronRight, Sparkles, MapPin, Calendar, ArrowRight, Copy, Check,
-    Menu, X, Download, LockKeyhole
+    Menu, X, Download, LockKeyhole, Award
 } from 'lucide-react';
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -24,16 +24,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Computer Vision & Applied AI Engineer',
-            supporting: 'Computer Vision Engineer in the R&D team at Tavil and Computer Engineering graduate from FIB-UPC, with experience in Python, FastAPI, LLMs, RAG, clinical NLP pipelines, Unity/VR and 3D graphics',
+            subtitle: "Building computer vision and AI systems for real-world applications — industrial vision, LLM systems and 3D/VR",
+            status: "Open to collaborations",
             cta: 'View Projects',
             download: 'Download CV'
         },
         about: {
             title: 'About Me',
-            description: 'I build end-to-end AI systems — backend, model integration, data pipelines and real user-facing interaction. Main focus: applied LLMs, computer vision, VR/AR and tools that solve real problems',
+            description: 'I build end-to-end AI systems — backend, model integration, data pipelines and real user-facing interaction. Main focus: computer vision, 3D perception, applied LLMs and VR',
             passion: 'Passionate about pushing the boundaries of human-computer interaction through immersive technologies and intelligent systems',
             location: 'Girona, Spain',
-            stat1: '1+ yr', stat1label: 'Research Exp.',
+            stat1: '1+ yr', stat1label: "Hands-on AI Experience",
             stat2: '4+', stat2label: 'AI Systems Built'
         },
         experience: {
@@ -50,8 +51,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Research Unit',
-                    role: 'AI / NLP Research Intern',
-                    desc: 'Clinical NLP pipelines for document anonymization — Python, AI models, benchmarking and evaluation in a medical context',
+                    role: "Machine Learning Engineer Intern",
+                    desc: "Implemented, fine-tuned and evaluated BERT-based models for clinical-text anonymization. Designed reproducible benchmarks, explored LLM-based synthetic data and integrated Google Vertex AI into the experimentation workflow.",
                     period: 'Sep 2025 – Mar 2026',
                     type: 'work'
                 },
@@ -67,9 +68,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcelona',
                     role: 'Computer Engineering Degree',
-                    desc: 'Algorithms, Python, C++, computer graphics, ML and system design',
+                    desc: "Algorithms, Python, C++, computer graphics, ML and system design · Bachelor Thesis grade: 9.5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Award",
+                    desc: "AI applied to energy markets, for the transfer proposal of my thesis' AI assistant architecture.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -86,12 +95,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Assistive Computer Vision',
+                    tag: 'Computer Vision',
+                    tagColor: 'purple',
+                    desc: 'Real-time object detection system designed to assist visually impaired users navigate',
+                    arch: ['Camera Input', 'YOLOv8 Detection', 'Object Filtering', 'Audio Output'],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Clinical NLP Anonymization Pipeline',
                     tag: 'Research Internship',
                     tagColor: 'amber',
                     desc: 'AI pipeline to anonymize sensitive clinical documents in a medical research context',
                     arch: ['Clinical Docs', 'Python Pipeline', 'AI Anonymization', 'Benchmarks', 'Evaluation'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'data pipelines'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Data pipelines'],
                     availability: 'Completed · Private repository',
                     link: null
                 },
@@ -103,15 +121,6 @@ const translations = {
                     arch: ['User Goals', 'Constraints', 'LLM Reasoning', 'Progression Rules', 'Workout Plan'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'prompt engineering', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Assistive Computer Vision',
-                    tag: 'Computer Vision',
-                    tagColor: 'purple',
-                    desc: 'Real-time object detection system designed to assist visually impaired users navigate',
-                    arch: ['Camera Input', 'YOLOv8 Detection', 'Object Filtering', 'Audio Output'],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -124,7 +133,7 @@ const translations = {
                     title: 'AI / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'LLM Evaluation'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'LLM Evaluation'],
                     exploring: ['LangChain', 'Agentic AI', 'Fine-tuning']
                 },
                 {
@@ -132,7 +141,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Data Pipelines', 'API Integration'],
-                    exploring: ['Cloud Deployment', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud Deployment', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -146,13 +155,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Image Processing', 'Benchmarking'],
-                    exploring: ['3D Vision', 'SLAM', 'Scene Understanding']
+                    exploring: ['3D Vision', 'Scene Understanding']
                 }
             ]
         },
         contact: {
             title: "Let's Connect",
-            subtitle: 'Open to AI, backend, research and immersive technology opportunities',
+            subtitle: "Open to computer vision, perception, applied AI and immersive technology opportunities",
             copyBtn: 'Click to copy email',
             copiedBtn: 'Email copied!'
         },
@@ -173,16 +182,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingeniero de Visión por Computador e IA Aplicada',
-            supporting: 'Computer Vision Engineer en el equipo de I+D de Tavil y graduado en Ingeniería Informática por la FIB-UPC, con experiencia en Python, FastAPI, LLMs, RAG, NLP clínico, Unity/VR y gráficos 3D',
+            subtitle: "Construyo sistemas de visión por computador e IA para aplicaciones reales — visión industrial, sistemas LLM y 3D/VR",
+            status: "Abierto a colaboraciones",
             cta: 'Ver Proyectos',
             download: 'Descargar CV'
         },
         about: {
             title: 'Sobre Mí',
-            description: 'Construyo sistemas de IA de extremo a extremo — backend, modelos, pipelines e interacción real. Foco en LLMs aplicados, visión por computador, VR/AR y herramientas que resuelven problemas reales',
+            description: 'Construyo sistemas de IA de extremo a extremo — backend, modelos, pipelines e interacción real. Foco principal: visión por computador, percepción 3D, LLMs aplicados y VR',
             passion: 'Apasionado por expandir los límites de la interacción humano-computadora a través de tecnologías inmersivas y sistemas inteligentes',
             location: 'Girona, España',
-            stat1: '+1 año', stat1label: 'Exp. Investigación',
+            stat1: '+1 año', stat1label: "Experiencia práctica en IA",
             stat2: '4+', stat2label: 'Sistemas IA'
         },
         experience: {
@@ -199,8 +209,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unidad de Investigación',
-                    role: 'Investigador IA / NLP (Prácticas)',
-                    desc: 'Pipelines de NLP clínico para anonimización de documentos — Python, modelos de IA y benchmarking en contexto médico',
+                    role: "Ingeniero de Machine Learning (Prácticas)",
+                    desc: "Implementación, fine-tuning y evaluación de modelos basados en BERT para la anonimización de textos clínicos. Diseño de benchmarks reproducibles, exploración de datos sintéticos basados en LLM e integración de Google Vertex AI en el flujo de experimentación.",
                     period: 'Sep 2025 – Mar 2026',
                     type: 'work'
                 },
@@ -216,9 +226,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcelona',
                     role: 'Grado en Ingeniería Informática',
-                    desc: 'Algoritmos, Python, C++, gráficos, ML y diseño de sistemas',
+                    desc: "Algoritmos, Python, C++, gráficos, ML y diseño de sistemas · Nota del Trabajo de Fin de Grado: 9,5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Premio",
+                    desc: "IA aplicada a los mercados energéticos, por la propuesta de transferencia de la arquitectura del asistente de IA de mi TFG.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -235,12 +253,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Visión por Computador Asistiva',
+                    tag: 'Visión por Computador',
+                    tagColor: 'purple',
+                    desc: 'Prototipo de detección de objetos para navegación asistiva, enfocado en detectar objetos relevantes para personas con discapacidad visual',
+                    arch: ['Entrada Cámara', 'Detección YOLOv8', 'Filtrado', 'Salida de Audio'],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Pipeline de Anonimización NLP Clínico',
                     tag: 'Prácticas de Investigación',
                     tagColor: 'amber',
                     desc: 'Pipeline para procesar y anonimizar documentos clínicos usando técnicas de IA/NLP. Incluyó scripts Python, benchmarking de modelos, evaluación de LLMs y flujos de procesamiento con privacidad',
                     arch: ['Documentos Clínicos', 'Pipeline Python', 'Anonimización IA', 'Benchmarks', 'Evaluación'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'pipelines'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Pipelines'],
                     availability: 'Completado · Repositorio privado',
                     link: null
                 },
@@ -252,15 +279,6 @@ const translations = {
                     arch: ['Objetivos', 'Restricciones', 'Razonamiento LLM', 'Reglas Progresión', 'Plan'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'Prompt Eng.', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Visión por Computador Asistiva',
-                    tag: 'Visión por Computador',
-                    tagColor: 'purple',
-                    desc: 'Prototipo de detección de objetos para navegación asistiva, enfocado en detectar objetos relevantes para personas con discapacidad visual',
-                    arch: ['Entrada Cámara', 'Detección YOLOv8', 'Filtrado', 'Salida de Audio'],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -271,7 +289,7 @@ const translations = {
                     title: 'IA / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'Evaluación LLMs'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Evaluación LLMs'],
                     exploring: ['LangChain', 'IA Agéntica', 'Fine-tuning']
                 },
                 {
@@ -279,7 +297,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Pipelines de Datos', 'Integración APIs'],
-                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -293,13 +311,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Procesado de Imagen', 'Benchmarking'],
-                    exploring: ['Visión 3D', 'SLAM', 'Comprensión de Escena']
+                    exploring: ['Visión 3D', 'Comprensión de Escena']
                 }
             ]
         },
         contact: {
             title: 'Conectemos',
-            subtitle: 'Abierto a oportunidades en IA, backend, investigación y tecnologías inmersivas',
+            subtitle: "Abierto a oportunidades en visión por computador, percepción, IA aplicada y tecnologías inmersivas",
             copyBtn: 'Clic para copiar email',
             copiedBtn: '¡Email copiado!'
         },
@@ -320,16 +338,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Enginyer de Visió per Computador i IA Aplicada',
-            supporting: "Computer Vision Engineer a l'equip d'R+D de Tavil i graduat en Enginyeria Informàtica per la FIB-UPC, amb experiència en Python, FastAPI, LLMs, RAG, NLP clínic, Unity/VR i gràfics 3D",
+            subtitle: "Construeixo sistemes de visió per computador i IA per a aplicacions reals — visió industrial, sistemes LLM i 3D/VR",
+            status: "Obert a col·laboracions",
             cta: 'Veure Projectes',
             download: 'Descarregar CV'
         },
         about: {
             title: 'Sobre Mi',
-            description: "Construeixo sistemes d'IA d'extrem a extrem — backend, models, pipelines i interacció real. Foco en LLMs aplicats, visió per computador, VR/AR i eines que resolen problemes reals",
+            description: "Construeixo sistemes d'IA d'extrem a extrem — backend, models, pipelines i interacció real. Focus principal: visió per computador, percepció 3D, LLMs aplicats i VR",
             passion: "Apassionat per expandir els límits de la interacció humà-ordinador a través de tecnologies immersives i sistemes intel·ligents",
             location: 'Girona, Espanya',
-            stat1: '+1 any', stat1label: 'Exp. Recerca',
+            stat1: '+1 any', stat1label: "Experiència pràctica en IA",
             stat2: '4+', stat2label: 'Sistemes IA'
         },
         experience: {
@@ -346,8 +365,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unitat de Recerca',
-                    role: 'Investigador IA / NLP (Pràctiques)',
-                    desc: "Pipelines de NLP clínic per anonimitzar documents — Python, models d'IA i benchmarking en context mèdic",
+                    role: "Enginyer de Machine Learning (Pràctiques)",
+                    desc: "Implementació, fine-tuning i avaluació de models basats en BERT per a l'anonimització de textos clínics. Disseny de benchmarks reproduïbles, exploració de dades sintètiques basades en LLM i integració de Google Vertex AI en el flux d'experimentació.",
                     period: 'Set 2025 – Mar 2026',
                     type: 'work'
                 },
@@ -363,9 +382,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcelona',
                     role: "Grau en Enginyeria Informàtica",
-                    desc: "Algorismes, Python, C++, gràfics, ML i disseny de sistemes",
+                    desc: "Algorismes, Python, C++, gràfics, ML i disseny de sistemes · Nota del Treball de Fi de Grau: 9,5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Premi",
+                    desc: "IA aplicada als mercats energètics, per la proposta de transferència de l'arquitectura de l'assistent d'IA del meu TFG.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -382,12 +409,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Visió per Computador Assistiva',
+                    tag: 'Visió per Computador',
+                    tagColor: 'purple',
+                    desc: "Prototip de detecció d'objectes per a navegació assistiva, enfocat a detectar objectes rellevants per a persones amb discapacitat visual",
+                    arch: ['Entrada Càmera', 'Detecció YOLOv8', 'Filtrat', 'Sortida Àudio'],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Pipeline NLP Clínic',
                     tag: 'Pràctiques de Recerca',
                     tagColor: 'amber',
                     desc: "Pipeline per processar i anonimitzar documents clínics usant tècniques d'IA/NLP. Va incloure scripts Python, benchmarking de models i fluxos d'avaluació amb privacitat",
                     arch: ['Documents Clínics', 'Pipeline Python', 'Anonimització IA', 'Benchmarks', 'Avaluació'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'pipelines'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Pipelines'],
                     availability: 'Completat · Repositori privat',
                     link: null
                 },
@@ -399,15 +435,6 @@ const translations = {
                     arch: ['Objectius', 'Restriccions', 'Raonament LLM', 'Regles Progressió', 'Pla'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'Prompt Eng.', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Visió per Computador Assistiva',
-                    tag: 'Visió per Computador',
-                    tagColor: 'purple',
-                    desc: "Prototip de detecció d'objectes per a navegació assistiva, enfocat a detectar objectes rellevants per a persones amb discapacitat visual",
-                    arch: ['Entrada Càmera', 'Detecció YOLOv8', 'Filtrat', 'Sortida Àudio'],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -418,7 +445,7 @@ const translations = {
                     title: 'IA / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'Avaluació LLMs'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Avaluació LLMs'],
                     exploring: ['LangChain', 'IA Agèntica', 'Fine-tuning']
                 },
                 {
@@ -426,7 +453,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Pipelines de Dades', 'Integració APIs'],
-                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -440,13 +467,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Processament Imatge', 'Benchmarking'],
-                    exploring: ['Visió 3D', 'SLAM', 'Comprensió Escena']
+                    exploring: ['Visió 3D', 'Comprensió Escena']
                 }
             ]
         },
         contact: {
             title: 'Connectem',
-            subtitle: 'Obert a oportunitats en IA, backend, recerca i tecnologies immersives',
+            subtitle: "Obert a oportunitats en visió per computador, percepció, IA aplicada i tecnologies immersives",
             copyBtn: 'Clic per copiar email',
             copiedBtn: 'Email copiat!'
         },
@@ -467,16 +494,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingegnere di Computer Vision e IA Applicata',
-            supporting: 'Computer Vision Engineer nel team R&S di Tavil e laureato in Ingegneria Informatica alla FIB-UPC, con esperienza in Python, FastAPI, LLMs, RAG, NLP clinico, Unity/VR e grafica 3D',
+            subtitle: "Sviluppo sistemi di computer vision e IA per applicazioni reali — visione industriale, sistemi LLM e 3D/VR",
+            status: "Aperto a collaborazioni",
             cta: 'Vedi Progetti',
             download: 'Scarica CV'
         },
         about: {
             title: 'Chi Sono',
-            description: "Costruisco sistemi IA end-to-end — backend, modelli, pipeline e interazione reale. Focus su LLM applicati, computer vision, VR/AR e strumenti che risolvono problemi reali",
+            description: "Costruisco sistemi IA end-to-end — backend, modelli, pipeline e interazione reale. Focus principale: computer vision, percezione 3D, LLM applicati e VR",
             passion: "Appassionato nel superare i confini dell'interazione uomo-computer attraverso tecnologie immersive e sistemi intelligenti",
             location: 'Girona, Spagna',
-            stat1: '+1 anno', stat1label: 'Esp. Ricerca',
+            stat1: '+1 anno', stat1label: "Esperienza pratica in IA",
             stat2: '4+', stat2label: 'Sistemi IA'
         },
         experience: {
@@ -493,8 +521,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unità di Ricerca',
-                    role: 'Ricercatore IA / NLP (Stage)',
-                    desc: 'Pipeline NLP clinico per anonimizzazione documenti — Python, modelli IA e benchmarking in ambito medico',
+                    role: "Machine Learning Engineer (Stage)",
+                    desc: "Implementazione, fine-tuning e valutazione di modelli basati su BERT per l'anonimizzazione di testi clinici. Progettazione di benchmark riproducibili, esplorazione di dati sintetici basati su LLM e integrazione di Google Vertex AI nel flusso di sperimentazione.",
                     period: 'Set 2025 – Mar 2026',
                     type: 'work'
                 },
@@ -510,9 +538,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcellona',
                     role: 'Laurea in Ingegneria Informatica',
-                    desc: 'Algoritmi, Python, C++, computer graphics, ML e progettazione sistemi',
+                    desc: "Algoritmi, Python, C++, computer graphics, ML e progettazione sistemi · Voto della tesi di laurea: 9,5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Premio",
+                    desc: "IA applicata ai mercati energetici, per la proposta di trasferimento dell'architettura dell'assistente IA della mia tesi.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -529,12 +565,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Computer Vision Assistiva',
+                    tag: 'Computer Vision',
+                    tagColor: 'purple',
+                    desc: 'Prototipo di rilevamento oggetti per navigazione assistiva, focalizzato sul rilevamento in tempo reale di oggetti rilevanti per persone ipovedenti',
+                    arch: ['Input Fotocamera', 'Rilevamento YOLOv8', 'Filtraggio', 'Output Audio'],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Pipeline NLP Clinico',
                     tag: 'Stage di Ricerca',
                     tagColor: 'amber',
                     desc: 'Pipeline per processare e anonimizzare documenti clinici con tecniche IA/NLP. Include script Python, benchmarking di modelli, valutazione LLM e flussi di elaborazione incentrati sulla privacy',
                     arch: ['Doc. Clinici', 'Pipeline Python', 'Anonimizzazione IA', 'Benchmarks', 'Valutazione'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'pipeline'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Pipeline'],
                     availability: 'Completato · Repository privato',
                     link: null
                 },
@@ -546,15 +591,6 @@ const translations = {
                     arch: ['Obiettivi', 'Vincoli', 'Ragionamento LLM', 'Regole Progressione', 'Piano'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'Prompt Eng.', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Computer Vision Assistiva',
-                    tag: 'Computer Vision',
-                    tagColor: 'purple',
-                    desc: 'Prototipo di rilevamento oggetti per navigazione assistiva, focalizzato sul rilevamento in tempo reale di oggetti rilevanti per persone ipovedenti',
-                    arch: ['Input Fotocamera', 'Rilevamento YOLOv8', 'Filtraggio', 'Output Audio'],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -565,7 +601,7 @@ const translations = {
                     title: 'IA / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'Valutazione LLMs'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Valutazione LLMs'],
                     exploring: ['LangChain', 'IA Agentiva', 'Fine-tuning']
                 },
                 {
@@ -573,7 +609,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Pipeline di Dati', 'Integrazione API'],
-                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -587,13 +623,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Elaborazione Immagini', 'Benchmarking'],
-                    exploring: ['Visione 3D', 'SLAM', 'Scene Understanding']
+                    exploring: ['Visione 3D', 'Scene Understanding']
                 }
             ]
         },
         contact: {
             title: 'Connettiamoci',
-            subtitle: 'Disponibile per opportunità in IA, backend, ricerca e tecnologie immersive',
+            subtitle: "Aperto a opportunità in computer vision, percezione, IA applicata e tecnologie immersive",
             copyBtn: 'Clic per copiare email',
             copiedBtn: 'Email copiata!'
         },
@@ -614,16 +650,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Ingénieur en Vision par Ordinateur et IA Appliquée',
-            supporting: 'Computer Vision Engineer dans l’équipe R&D de Tavil et diplômé en Ingénierie Informatique de la FIB-UPC, avec expérience en Python, FastAPI, LLMs, RAG, NLP clinique, Unity/VR et graphiques 3D',
+            subtitle: "Je développe des systèmes de vision par ordinateur et d'IA pour des applications réelles — vision industrielle, systèmes LLM et 3D/VR",
+            status: "Ouvert aux collaborations",
             cta: 'Voir Projets',
             download: 'Télécharger CV'
         },
         about: {
             title: 'À Propos',
-            description: "Je construis des systèmes IA de bout en bout — backend, modèles, pipelines et interaction réelle. Focus sur LLMs appliqués, vision par ordinateur, VR/AR et outils qui résolvent de vrais problèmes",
+            description: "Je construis des systèmes IA de bout en bout — backend, modèles, pipelines et interaction réelle. Focus principal : vision par ordinateur, perception 3D, LLMs appliqués et VR",
             passion: "Passionné par repousser les limites de l'interaction homme-machine grâce aux technologies immersives et aux systèmes intelligents",
             location: 'Girona, Espagne',
-            stat1: '+1 an', stat1label: 'Exp. Recherche',
+            stat1: '+1 an', stat1label: "Expérience pratique en IA",
             stat2: '4+', stat2label: 'Systèmes IA'
         },
         experience: {
@@ -640,8 +677,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Unité de Recherche',
-                    role: 'Chercheur IA / NLP (Stage)',
-                    desc: "Pipelines NLP cliniques pour l'anonymisation de documents — Python, modèles IA et benchmarks en contexte médical",
+                    role: "Ingénieur Machine Learning (Stage)",
+                    desc: "Implémentation, fine-tuning et évaluation de modèles basés sur BERT pour l'anonymisation de textes cliniques. Conception de benchmarks reproductibles, exploration de données synthétiques basées sur les LLM et intégration de Google Vertex AI dans le flux d'expérimentation.",
                     period: 'Sep 2025 – Mars 2026',
                     type: 'work'
                 },
@@ -657,9 +694,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcelone',
                     role: "Licence en Ingénierie Informatique",
-                    desc: "Algorithmes, Python, C++, infographie, ML et conception de systèmes",
+                    desc: "Algorithmes, Python, C++, infographie, ML et conception de systèmes · Note du mémoire de fin d'études : 9,5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Prix",
+                    desc: "IA appliquée aux marchés de l'énergie, pour la proposition de transfert de l'architecture de l'assistant IA de mon mémoire.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -676,12 +721,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Vision par Ordinateur Assistive',
+                    tag: 'Vision par Ordinateur',
+                    tagColor: 'purple',
+                    desc: "Prototype de détection d'objets pour la navigation assistive, axé sur la détection d'objets pertinents pour les malvoyants en temps réel",
+                    arch: ["Entrée Caméra", "Détection YOLOv8", "Filtrage", "Sortie Audio"],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Pipeline NLP Clinique',
                     tag: 'Stage de Recherche',
                     tagColor: 'amber',
                     desc: "Pipeline pour traiter et anonymiser des documents cliniques avec des techniques IA/NLP. Inclut des scripts Python, benchmarking de modèles, évaluation LLM et flux de traitement axés sur la confidentialité",
                     arch: ['Doc. Cliniques', 'Pipeline Python', 'Anonymisation IA', 'Benchmarks', 'Évaluation'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'pipelines'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Pipelines'],
                     availability: 'Terminé · Dépôt privé',
                     link: null
                 },
@@ -693,15 +747,6 @@ const translations = {
                     arch: ['Objectifs', 'Contraintes', 'Raisonnement LLM', 'Règles Progression', 'Plan'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'Prompt Eng.', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Vision par Ordinateur Assistive',
-                    tag: 'Vision par Ordinateur',
-                    tagColor: 'purple',
-                    desc: "Prototype de détection d'objets pour la navigation assistive, axé sur la détection d'objets pertinents pour les malvoyants en temps réel",
-                    arch: ["Entrée Caméra", "Détection YOLOv8", "Filtrage", "Sortie Audio"],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -712,7 +757,7 @@ const translations = {
                     title: 'IA / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'Évaluation LLMs'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Évaluation LLMs'],
                     exploring: ['LangChain', 'IA Agentique', 'Fine-tuning']
                 },
                 {
@@ -720,7 +765,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Pipelines de Données', 'Intégration API'],
-                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -734,13 +779,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Traitement Image', 'Benchmarking'],
-                    exploring: ['Vision 3D', 'SLAM', 'Compréhension Scène']
+                    exploring: ['Vision 3D', 'Compréhension Scène']
                 }
             ]
         },
         contact: {
             title: 'Connectons-nous',
-            subtitle: 'Ouvert aux opportunités en IA, backend, recherche et technologies immersives',
+            subtitle: "Ouvert aux opportunités en vision par ordinateur, perception, IA appliquée et technologies immersives",
             copyBtn: 'Cliquer pour copier email',
             copiedBtn: 'Email copié !'
         },
@@ -761,16 +806,17 @@ const translations = {
         header: {
             name: 'Joan Vila Orús',
             role: 'Computer Vision & Applied AI Engineer',
-            supporting: 'Computer Vision Engineer im F&E-Team von Tavil und Informatikabsolvent der FIB-UPC, mit Erfahrung in Python, FastAPI, LLMs, RAG, klinischem NLP, Unity/VR und 3D-Grafik',
+            subtitle: "Ich entwickle Computer-Vision- und KI-Systeme für reale Anwendungen — industrielle Bildverarbeitung, LLM-Systeme und 3D/VR",
+            status: "Offen für Kooperationen",
             cta: 'Projekte Ansehen',
             download: 'CV Herunterladen'
         },
         about: {
             title: 'Über Mich',
-            description: 'Ich baue KI-Systeme von Anfang bis Ende — Backend, Modellintegration, Datenpipelines und reale Nutzerinteraktion. Fokus auf angewandte LLMs, Computer Vision, VR/AR und Tools, die echte Probleme lösen',
+            description: 'Ich baue KI-Systeme von Anfang bis Ende — Backend, Modellintegration, Datenpipelines und reale Nutzerinteraktion. Schwerpunkte: Computer Vision, 3D-Wahrnehmung, angewandte LLMs und VR',
             passion: 'Leidenschaftlich daran interessiert, die Grenzen der Mensch-Computer-Interaktion durch immersive Technologien und intelligente Systeme zu erweitern',
             location: 'Girona, Spanien',
-            stat1: '+1 Jahr', stat1label: 'Forschungserf.',
+            stat1: '+1 Jahr', stat1label: "Praktische KI-Erfahrung",
             stat2: '4+', stat2label: 'KI-Systeme'
         },
         experience: {
@@ -787,8 +833,8 @@ const translations = {
                 {
                     org: 'Hospital Clínic de Barcelona',
                     subtitle: 'Forschungsabteilung',
-                    role: 'KI / NLP Forschungspraktikant',
-                    desc: 'Klinische NLP-Pipelines zur Dokumentenanonymisierung — Python, KI-Modelle und Benchmarking im medizinischen Kontext',
+                    role: "Machine Learning Engineer (Praktikum)",
+                    desc: "Implementierung, Fine-Tuning und Evaluation BERT-basierter Modelle zur Anonymisierung klinischer Texte. Entwurf reproduzierbarer Benchmarks, Erkundung LLM-basierter synthetischer Daten und Integration von Google Vertex AI in den Experimentier-Workflow.",
                     period: 'Sep 2025 – Mär 2026',
                     type: 'work'
                 },
@@ -804,9 +850,17 @@ const translations = {
                     org: 'UPC – FIB',
                     subtitle: 'Barcelona',
                     role: 'Bachelor Informatik',
-                    desc: 'Algorithmen, Python, C++, Computergrafik, ML und Systemdesign',
+                    desc: "Algorithmen, Python, C++, Computergrafik, ML und Systemdesign · Note der Bachelorarbeit: 9,5/10",
                     period: '2022 – 2026',
                     type: 'education'
+                },
+                {
+                    org: 'Magnus Award 2026',
+                    subtitle: 'FIB-UPC',
+                    role: "Auszeichnung",
+                    desc: "KI für Energiemärkte, für den Transfervorschlag der KI-Assistenten-Architektur meiner Bachelorarbeit.",
+                    period: '2026',
+                    type: 'award'
                 }
             ]
         },
@@ -823,12 +877,21 @@ const translations = {
                     link: 'https://github.com/vilavilla/vr-embodied-ai-agent'
                 },
                 {
+                    name: 'Assistive Computer Vision',
+                    tag: 'Computer Vision',
+                    tagColor: 'purple',
+                    desc: 'Objekterkennungsprototyp für assistive Navigation, fokussiert auf die Echtzeit-Erkennung relevanter Objekte für sehbehinderte Personen',
+                    arch: ['Kamera-Eingang', 'YOLOv8-Erkennung', 'Filterung', 'Audio-Ausgabe'],
+                    tech: ['Python', 'YOLOv8', 'OpenCV'],
+                    link: 'https://github.com/vilavilla/BlindNav'
+                },
+                {
                     name: 'Klinische NLP-Anonymisierungspipeline',
                     tag: 'Forschungspraktikum',
                     tagColor: 'amber',
                     desc: 'Pipeline zur Verarbeitung und Anonymisierung klinischer Dokumente mit KI/NLP. Enthält Python-Skripte, Modell-Benchmarking, LLM-Evaluation und datenschutzorientierte Verarbeitungsworkflows',
                     arch: ['Klin. Dokumente', 'Python Pipeline', 'KI-Anonymisierung', 'Benchmarks', 'Evaluation'],
-                    tech: ['Python', 'PyTorch', 'Transformers', 'NLP', 'Gemini API', 'AWS', 'Datenpipelines'],
+                    tech: ['Python', 'PyTorch', 'Transformers', 'BERT', 'Fine-tuning', 'NLP', 'Vertex AI', 'Benchmarking', 'Datenpipelines'],
                     availability: 'Abgeschlossen · Privates Repository',
                     link: null
                 },
@@ -840,15 +903,6 @@ const translations = {
                     arch: ['Ziele', 'Einschränkungen', 'LLM-Reasoning', 'Progressionsregeln', 'Trainingsplan'],
                     tech: ['Python', 'FastAPI', 'LangChain', 'LLM APIs', 'Prompt Eng.', 'RAG', 'REST APIs'],
                     link: 'https://github.com/vilavilla/ENTRENADOR'
-                },
-                {
-                    name: 'Assistive Computer Vision',
-                    tag: 'Computer Vision',
-                    tagColor: 'purple',
-                    desc: 'Objekterkennungsprototyp für assistive Navigation, fokussiert auf die Echtzeit-Erkennung relevanter Objekte für sehbehinderte Personen',
-                    arch: ['Kamera-Eingang', 'YOLOv8-Erkennung', 'Filterung', 'Audio-Ausgabe'],
-                    tech: ['Python', 'YOLOv8', 'OpenCV', 'TensorFlow'],
-                    link: 'https://github.com/vilavilla/BlindNav'
                 }
             ]
         },
@@ -859,7 +913,7 @@ const translations = {
                     title: 'KI / LLMs',
                     icon: 'brain',
                     strong: ['Python', 'PyTorch', 'Transformers', 'LLM APIs', 'Prompt Engineering'],
-                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'Gemini API', 'LLM-Evaluation'],
+                    working: ['RAG', 'ChromaDB', 'Cross-Encoder', 'LLM-Evaluation'],
                     exploring: ['LangChain', 'Agentische KI', 'Fine-tuning']
                 },
                 {
@@ -867,7 +921,7 @@ const translations = {
                     icon: 'terminal',
                     strong: ['Python', 'FastAPI', 'REST APIs', 'Git / GitHub'],
                     working: ['Docker', 'Linux', 'Datenpipelines', 'API-Integration'],
-                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS']
+                    exploring: ['Cloud', 'GCP / Vertex AI', 'AWS (basic)']
                 },
                 {
                     title: '3D / XR',
@@ -881,13 +935,13 @@ const translations = {
                     icon: 'eye',
                     strong: [],
                     working: ['OpenCV', 'YOLOv8', 'Bildverarbeitung', 'Benchmarking'],
-                    exploring: ['3D Vision', 'SLAM', 'Scene Understanding']
+                    exploring: ['3D Vision', 'Scene Understanding']
                 }
             ]
         },
         contact: {
             title: 'Verbinden wir uns',
-            subtitle: 'Offen für Möglichkeiten in KI, Backend, Forschung und immersiven Technologien',
+            subtitle: "Offen für Möglichkeiten in Computer Vision, Wahrnehmung, angewandter KI und immersiven Technologien",
             copyBtn: 'Klicken zum Kopieren der E-Mail',
             copiedBtn: 'E-Mail kopiert!'
         },
@@ -1104,7 +1158,9 @@ const TimelineItem = ({ item, isLast }) => (
         >
             {item.type === 'work'
                 ? <Briefcase className="w-2.5 h-2.5 text-blue-400" />
-                : <GraduationCap className="w-2.5 h-2.5 text-purple-400" />
+                : item.type === 'award'
+                    ? <Award className="w-2.5 h-2.5 text-purple-400" />
+                    : <GraduationCap className="w-2.5 h-2.5 text-purple-400" />
             }
         </motion.div>
 
@@ -1138,7 +1194,7 @@ const gradientMap = {
     purple: 'from-purple-500 to-pink-500'
 };
 
-const projectIcons = [Bot, Database, Brain, Eye];
+const projectIcons = [Bot, Eye, Database, Brain];
 
 const ProjectCard = ({ project, index }) => {
     const colors  = tagColorMap[project.tagColor] || tagColorMap.blue;
@@ -1529,6 +1585,20 @@ function App() {
                         className="max-w-7xl w-full mx-auto grid lg:grid-cols-[1.08fr_.92fr] items-center gap-14 lg:gap-8"
                     >
                         <div className="text-center lg:text-left relative z-10">
+                            {/* Status badge */}
+                            <motion.div
+                                variants={scaleIn}
+                                className="status-badge inline-flex items-center gap-2.5 px-4 py-2 rounded-full mb-8"
+                            >
+                                <span className="relative flex h-2 w-2">
+                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
+                                </span>
+                                <span className="text-sm font-medium text-emerald-400">
+                                    {t.header.status}
+                                </span>
+                            </motion.div>
+
                             {/* Name */}
                             <motion.h1
                                 variants={fadeInUp}
@@ -1546,9 +1616,17 @@ function App() {
                             {/* Role */}
                             <motion.p
                                 variants={fadeInUp}
-                                className="text-lg sm:text-xl mb-7 font-medium dark:text-zinc-300 text-slate-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
+                                className="text-lg sm:text-xl mb-3 font-medium dark:text-zinc-300 text-slate-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
                             >
                                 {t.header.role}
+                            </motion.p>
+
+                            {/* Subtitle */}
+                            <motion.p
+                                variants={fadeInUp}
+                                className="text-base mb-7 dark:text-zinc-400 text-slate-500 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
+                            >
+                                {t.header.subtitle}
                             </motion.p>
 
                             {/* Tech pills */}
