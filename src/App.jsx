@@ -23,9 +23,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'AI / Backend Engineer building LLM systems and immersive 3D applications',
+            role: 'Computer Vision & Applied AI Engineer',
             supporting: 'Computer Vision Engineer in the R&D team at Tavil and Computer Engineering graduate from FIB-UPC, with experience in Python, FastAPI, LLMs, RAG, clinical NLP pipelines, Unity/VR and 3D graphics',
-            status: 'Open to Work / Research',
             cta: 'View Projects',
             download: 'Download CV'
         },
@@ -33,7 +32,7 @@ const translations = {
             title: 'About Me',
             description: 'I build end-to-end AI systems — backend, model integration, data pipelines and real user-facing interaction. Main focus: applied LLMs, computer vision, VR/AR and tools that solve real problems',
             passion: 'Passionate about pushing the boundaries of human-computer interaction through immersive technologies and intelligent systems',
-            location: 'Barcelona, Spain',
+            location: 'Girona, Spain',
             stat1: '1+ yr', stat1label: 'Research Exp.',
             stat2: '4+', stat2label: 'AI Systems Built'
         },
@@ -53,7 +52,7 @@ const translations = {
                     subtitle: 'Research Unit',
                     role: 'AI / NLP Research Intern',
                     desc: 'Clinical NLP pipelines for document anonymization — Python, AI models, benchmarking and evaluation in a medical context',
-                    period: 'Oct 2025 – Feb 2026',
+                    period: 'Sep 2025 – Mar 2026',
                     type: 'work'
                 },
                 {
@@ -173,9 +172,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'Ingeniero IA / Backend construyendo sistemas LLM y aplicaciones 3D inmersivas',
+            role: 'Ingeniero de Visión por Computador e IA Aplicada',
             supporting: 'Computer Vision Engineer en el equipo de I+D de Tavil y graduado en Ingeniería Informática por la FIB-UPC, con experiencia en Python, FastAPI, LLMs, RAG, NLP clínico, Unity/VR y gráficos 3D',
-            status: 'Abierto a Trabajo / Investigación',
             cta: 'Ver Proyectos',
             download: 'Descargar CV'
         },
@@ -183,7 +181,7 @@ const translations = {
             title: 'Sobre Mí',
             description: 'Construyo sistemas de IA de extremo a extremo — backend, modelos, pipelines e interacción real. Foco en LLMs aplicados, visión por computador, VR/AR y herramientas que resuelven problemas reales',
             passion: 'Apasionado por expandir los límites de la interacción humano-computadora a través de tecnologías inmersivas y sistemas inteligentes',
-            location: 'Barcelona, España',
+            location: 'Girona, España',
             stat1: '+1 año', stat1label: 'Exp. Investigación',
             stat2: '4+', stat2label: 'Sistemas IA'
         },
@@ -203,7 +201,7 @@ const translations = {
                     subtitle: 'Unidad de Investigación',
                     role: 'Investigador IA / NLP (Prácticas)',
                     desc: 'Pipelines de NLP clínico para anonimización de documentos — Python, modelos de IA y benchmarking en contexto médico',
-                    period: 'Oct 2025 – Feb 2026',
+                    period: 'Sep 2025 – Mar 2026',
                     type: 'work'
                 },
                 {
@@ -321,9 +319,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'Enginyer IA / Backend construint sistemes LLM i aplicacions 3D immersives',
+            role: 'Enginyer de Visió per Computador i IA Aplicada',
             supporting: "Computer Vision Engineer a l'equip d'R+D de Tavil i graduat en Enginyeria Informàtica per la FIB-UPC, amb experiència en Python, FastAPI, LLMs, RAG, NLP clínic, Unity/VR i gràfics 3D",
-            status: 'Obert a Treball / Recerca',
             cta: 'Veure Projectes',
             download: 'Descarregar CV'
         },
@@ -331,7 +328,7 @@ const translations = {
             title: 'Sobre Mi',
             description: "Construeixo sistemes d'IA d'extrem a extrem — backend, models, pipelines i interacció real. Foco en LLMs aplicats, visió per computador, VR/AR i eines que resolen problemes reals",
             passion: "Apassionat per expandir els límits de la interacció humà-ordinador a través de tecnologies immersives i sistemes intel·ligents",
-            location: 'Barcelona, Espanya',
+            location: 'Girona, Espanya',
             stat1: '+1 any', stat1label: 'Exp. Recerca',
             stat2: '4+', stat2label: 'Sistemes IA'
         },
@@ -351,7 +348,7 @@ const translations = {
                     subtitle: 'Unitat de Recerca',
                     role: 'Investigador IA / NLP (Pràctiques)',
                     desc: "Pipelines de NLP clínic per anonimitzar documents — Python, models d'IA i benchmarking en context mèdic",
-                    period: 'Oct 2025 – Feb 2026',
+                    period: 'Set 2025 – Mar 2026',
                     type: 'work'
                 },
                 {
@@ -469,9 +466,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'Ingegnere IA / Backend che sviluppa sistemi LLM e applicazioni 3D immersive',
+            role: 'Ingegnere di Computer Vision e IA Applicata',
             supporting: 'Computer Vision Engineer nel team R&S di Tavil e laureato in Ingegneria Informatica alla FIB-UPC, con esperienza in Python, FastAPI, LLMs, RAG, NLP clinico, Unity/VR e grafica 3D',
-            status: 'Disponibile per Lavoro / Ricerca',
             cta: 'Vedi Progetti',
             download: 'Scarica CV'
         },
@@ -479,7 +475,7 @@ const translations = {
             title: 'Chi Sono',
             description: "Costruisco sistemi IA end-to-end — backend, modelli, pipeline e interazione reale. Focus su LLM applicati, computer vision, VR/AR e strumenti che risolvono problemi reali",
             passion: "Appassionato nel superare i confini dell'interazione uomo-computer attraverso tecnologie immersive e sistemi intelligenti",
-            location: 'Barcellona, Spagna',
+            location: 'Girona, Spagna',
             stat1: '+1 anno', stat1label: 'Esp. Ricerca',
             stat2: '4+', stat2label: 'Sistemi IA'
         },
@@ -499,7 +495,7 @@ const translations = {
                     subtitle: 'Unità di Ricerca',
                     role: 'Ricercatore IA / NLP (Stage)',
                     desc: 'Pipeline NLP clinico per anonimizzazione documenti — Python, modelli IA e benchmarking in ambito medico',
-                    period: 'Ott 2025 – Feb 2026',
+                    period: 'Set 2025 – Mar 2026',
                     type: 'work'
                 },
                 {
@@ -617,9 +613,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'Ingénieur IA / Backend développant des systèmes LLM et applications 3D immersives',
+            role: 'Ingénieur en Vision par Ordinateur et IA Appliquée',
             supporting: 'Computer Vision Engineer dans l’équipe R&D de Tavil et diplômé en Ingénierie Informatique de la FIB-UPC, avec expérience en Python, FastAPI, LLMs, RAG, NLP clinique, Unity/VR et graphiques 3D',
-            status: 'Ouvert aux Opportunités / Recherche',
             cta: 'Voir Projets',
             download: 'Télécharger CV'
         },
@@ -627,7 +622,7 @@ const translations = {
             title: 'À Propos',
             description: "Je construis des systèmes IA de bout en bout — backend, modèles, pipelines et interaction réelle. Focus sur LLMs appliqués, vision par ordinateur, VR/AR et outils qui résolvent de vrais problèmes",
             passion: "Passionné par repousser les limites de l'interaction homme-machine grâce aux technologies immersives et aux systèmes intelligents",
-            location: 'Barcelone, Espagne',
+            location: 'Girona, Espagne',
             stat1: '+1 an', stat1label: 'Exp. Recherche',
             stat2: '4+', stat2label: 'Systèmes IA'
         },
@@ -647,7 +642,7 @@ const translations = {
                     subtitle: 'Unité de Recherche',
                     role: 'Chercheur IA / NLP (Stage)',
                     desc: "Pipelines NLP cliniques pour l'anonymisation de documents — Python, modèles IA et benchmarks en contexte médical",
-                    period: 'Oct 2025 – Fév 2026',
+                    period: 'Sep 2025 – Mars 2026',
                     type: 'work'
                 },
                 {
@@ -765,9 +760,8 @@ const translations = {
         },
         header: {
             name: 'Joan Vila Orús',
-            role: 'KI / Backend Engineer, der LLM-Systeme und immersive 3D-Anwendungen entwickelt',
+            role: 'Computer Vision & Applied AI Engineer',
             supporting: 'Computer Vision Engineer im F&E-Team von Tavil und Informatikabsolvent der FIB-UPC, mit Erfahrung in Python, FastAPI, LLMs, RAG, klinischem NLP, Unity/VR und 3D-Grafik',
-            status: 'Offen für Arbeit / Forschung',
             cta: 'Projekte Ansehen',
             download: 'CV Herunterladen'
         },
@@ -775,7 +769,7 @@ const translations = {
             title: 'Über Mich',
             description: 'Ich baue KI-Systeme von Anfang bis Ende — Backend, Modellintegration, Datenpipelines und reale Nutzerinteraktion. Fokus auf angewandte LLMs, Computer Vision, VR/AR und Tools, die echte Probleme lösen',
             passion: 'Leidenschaftlich daran interessiert, die Grenzen der Mensch-Computer-Interaktion durch immersive Technologien und intelligente Systeme zu erweitern',
-            location: 'Barcelona, Spanien',
+            location: 'Girona, Spanien',
             stat1: '+1 Jahr', stat1label: 'Forschungserf.',
             stat2: '4+', stat2label: 'KI-Systeme'
         },
@@ -795,7 +789,7 @@ const translations = {
                     subtitle: 'Forschungsabteilung',
                     role: 'KI / NLP Forschungspraktikant',
                     desc: 'Klinische NLP-Pipelines zur Dokumentenanonymisierung — Python, KI-Modelle und Benchmarking im medizinischen Kontext',
-                    period: 'Okt 2025 – Feb 2026',
+                    period: 'Sep 2025 – Mär 2026',
                     type: 'work'
                 },
                 {
@@ -1535,20 +1529,6 @@ function App() {
                         className="max-w-7xl w-full mx-auto grid lg:grid-cols-[1.08fr_.92fr] items-center gap-14 lg:gap-8"
                     >
                         <div className="text-center lg:text-left relative z-10">
-                            {/* Status badge */}
-                            <motion.div
-                                variants={scaleIn}
-                                className="status-badge inline-flex items-center gap-2.5 px-4 py-2 rounded-full mb-8"
-                            >
-                                <span className="relative flex h-2 w-2">
-                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
-                                </span>
-                                <span className="text-sm font-medium text-emerald-400">
-                                    {t.header.status}
-                                </span>
-                            </motion.div>
-
                             {/* Name */}
                             <motion.h1
                                 variants={fadeInUp}
