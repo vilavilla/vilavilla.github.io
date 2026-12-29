@@ -7,6 +7,7 @@ import {
     ChevronRight, Sparkles, MapPin, Calendar, ArrowRight, Copy, Check,
     Menu, X, Download, LockKeyhole, Award
 } from 'lucide-react';
+import HeroScene from './HeroScene';
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // TRANSLATIONS — Multi-language support (EN, ES, CAT, IT, FR, DE)
@@ -1381,7 +1382,7 @@ const FloatingParticles = () => {
     );
 };
 
-const HeroVisual = () => {
+const HeroVisual = ({ isDark }) => {
     const orbitNodes = [
         { Icon: Brain, className: 'orbit-node node-1' },
         { Icon: Code2, className: 'orbit-node node-2' },
@@ -1403,16 +1404,7 @@ const HeroVisual = () => {
                 animate={{ rotate: -360 }}
                 transition={{ duration: 22, repeat: Infinity, ease: 'linear' }}
             />
-            <div className="hero-core-wrap">
-                <motion.div
-                    className="hero-core"
-                    animate={{ y: [0, -8, 0], rotate: [0, 1.5, 0] }}
-                    transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
-                >
-                    <span>JV</span>
-                    <div className="core-scanline" />
-                </motion.div>
-            </div>
+            <HeroScene isDark={isDark} />
             {orbitNodes.map(({ Icon, className }, index) => (
                 <motion.div
                     key={className}
@@ -1697,8 +1689,8 @@ function App() {
                             </motion.div>
                         </div>
 
-                        <div className="hidden sm:block">
-                            <HeroVisual />
+                        <div>
+                            <HeroVisual isDark={isDark} />
                         </div>
                     </motion.div>
                 </section>
